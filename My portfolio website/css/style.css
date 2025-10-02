@@ -1,0 +1,133 @@
+body {
+	margin: 0;
+	font-family: 'Segoe UI', sans-serif;
+	background-color: #003333;
+	color: #F0D9A9;
+}
+
+header {
+	background-image: url("../images/Game Website Header Background.jpg");
+	background-size: contain;align-content: center;
+	color: #F0D9A9;
+	text-align: center;
+	padding: 40px 20px;
+}
+
+h1 {
+	font-size: 3em;
+	margin: 0;
+}
+
+.tagline {
+	font-size: 1.2em;
+	font-style: italic;
+}
+
+.featured-project {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	padding: 40px 20px;
+}
+
+.featured-project img {
+	max-width: 400px;
+	border-radius: 10px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+	margin-right: 30px;
+}
+
+.project-info h2 {
+    display: inline-block;
+    font-weight: bold;
+    font-size: 1.5em;
+    color: #c94c3a;
+	text-shadow: 1px 1px 0 #7a1e18, 0.5px 0 rgba(255, 255, 255, 0.6), -2px 0 black, 0 0.01px 0 rgba(255, 255, 255, 0.6), 0 2px black;
+}
+
+.projects-page header p {
+	margin-top: 40px;
+	font-size: 2.0em;
+}
+
+.cta-button {
+	background: linear-gradient(to bottom, #a93226 0%, #7b241c 100%);
+	color: #fffff0;
+	padding: 12px 24px;
+	border: 2px solid #a93226;
+	border-radius: 6px;
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 4px 4px rgba(0, 0, 0, 0.2);
+	text-decoration: none;
+	transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+	border-radius: 5px;
+	display: inLine-block;
+	text-align: center;
+}
+
+.cta-button-container {
+	text-align: center;
+}
+
+.cta-button:hover {
+	transform: scale(1.04);
+	background: linear-gradient(to bottom, #c0392b 0%, #922b21 100%);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 6px 10px rgba(0, 0, 0, 0.3), 0 0 12px rgba(255, 255, 255, 0.2);
+}
+
+.cta-button:active {
+	transform: scale(0.98);
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.projects-page header {
+	background-color: #F0D9A9;
+	color: #fffff0;
+}
+
+.projects-page .project-card {
+	margin-bottom: 32px;
+	padding: 20px;
+	background: #2c2c2c;
+	border-radius: 8px;
+	box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+.projects-page header {
+	background-image: url('../images/background.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	color: #FAF3E0;
+	text-shadow: 2px 2px 6px #003333, 2px 2px 6px rgba(0, 0, 0, 3);	
+}
+
+.projects-page h1 {
+	font-size: 4rem;
+	font-family: 'Uncial Antiqua', cursive;
+}
+
+.projects-page p {
+	color: #AEEFFF;
+	font-size: 3.5rem;
+	font-weight: 700;
+	font-family: 'Forum', serif;
+	text-shadow: 2px 2px 6px black, 2px 2px 6px rgba(0, 0, 0, 3);
+	letter-spacing: 1px;
+	text-align: center;
+}
+
+.projects-page .project-card h2 {
+	font-size: 2.0rem;
+	text-align: center;
+	font-family: 'Cinzel Decorative', serif;
+}
+
+.projects-page .project-card p {
+	font-size: 1.6rem;
+	text-align: center;
+	color: #E6E6FA;
+	text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+	
+}
+	
